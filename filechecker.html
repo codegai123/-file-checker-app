@@ -1,0 +1,20 @@
+# AI file checker
+import scan  # Assuming this is a custom module
+
+criteria = ""  # You need to define criteria, or remove if unused
+
+decision = {'good (G)', 'flawed (F)'}
+
+while True:
+    user_input = input('Enter a file status (G for Good, F for Flawed): ').upper()
+
+    if user_input == 'G':
+        print('Scanned page successful')
+    elif user_input == 'F':
+        print('Scanned page unsuccessful')
+    else:
+        print('Invalid decision')
+        break
+
+    print('Thanks for your patronage')
+  
